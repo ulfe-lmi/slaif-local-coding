@@ -13,7 +13,7 @@ Status: inert component law for objective 021 (`oap/021-cache-token-compiler`),
 implementing B01–B04 and the compiler half of C03 at the INERT component layer
 over the ACTUAL accepted 018 current P/T records, the accepted 019 RAM owner /
 single-flight work plane and the whole-020 protected session recovery
-component. PENDING strategic review at its bounded inert component scope;
+component. ACCEPTED at its bounded inert component scope (whole 021 accepted);
 no configuration key, no request-pipeline wiring, no v1 runtime activation.
 
 Owning modules and tests (all under
@@ -305,8 +305,12 @@ admitted entries (018-t) and VALIDATED compiled indexes:
 All five modules are inert typed components under
 `src/slaif_local_coding/constitution/bundles/`: no configuration key, no
 request-pipeline wiring, no v1 runtime activation, no legacy behavior change,
-no runtime success claim from this component. Explicit opt-in configuration
-and transactional source replacement / forwarding (022), the full stack
-(023) and genuine Codex / actual-model qualification — including deployed-
-fixture tokenizer equivalence (024) — remain mandatory and NOT RUN. No
-benchmark, release, deployment or cutover is authorized by this contract.
+no runtime success claim from this component. Explicit opt-in configuration and transactional source replacement
+/ forwarding (022), the full stack (023) and genuine Codex /
+actual-model qualification (024) were delivered in those objectives
+at their recorded bounded scopes (the 024 native scope: one real
+`/compact` with the two byte-identical compiled blocks reused,
+subagent tools disabled at the 4,096-character description bound);
+the deployed-fixture tokenizer equivalence actual-model half
+remains NOT RUN at that scope. No benchmark, release, deployment
+or cutover is authorized by this contract.

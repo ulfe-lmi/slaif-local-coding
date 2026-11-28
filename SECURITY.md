@@ -111,9 +111,7 @@ generation only after the ACTUAL successful publication of the exact
 snapshot the edits rely on — the retained successful publish is bound to
 the exact snapshot/epoch it actually published, a faulted publication
 keeps the prior bound, and a newer undurable record set is refused (the
-fixed typed v1 refusal, no raw fallback forward). The store remains
-PENDING strategic review at its bounded scope, and the default
-prohibition applies unchanged in the legacy profile. The 022-c marker
+fixed typed v1 refusal, no raw fallback forward). The store is accepted at its bounded recovery-component scope, and the default prohibition applies unchanged in the legacy profile. The 022-c marker
 key is a distinct application-owned private key carried only as a
 PROTECTED ENVIRONMENT REFERENCE (`marker_key_env`): resolved once at v1
 runtime construction, held in process memory (repr-suppressed), never a

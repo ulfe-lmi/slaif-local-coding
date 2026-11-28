@@ -17,13 +17,14 @@
 - [RC handoff](RC-HANDOFF.md): retrieve and verify the immutable artifact.
 - [Cutover and rollback plan](RELEASE-CUTOVER-RUNBOOK.md): separately authorized live changes.
 
-## Cache rework (planned profile)
+## Cache rework (dependency-bundle cache profile)
 
 - [Dependency-bundle cache rework (human handoff)](CACHE-REWORK.md): approved
   rules, contracts and acceptance matrix.
 - [Implementation plan](CACHE-IMPLEMENTATION-PLAN.md): resolved engineering
   choices and stage succession.
 - [Stage ledger](CACHE-REWORK-LEDGER.md): criterion-level delivery state.
+- [024-k qualification handoff](../oap/reports/024-k-cache-qualification-evidence-and-artifact-handoff.md): development-scope qualification evidence (installed adapter, loopback Codex client, approved Qwen model) and the tested development artifact.
 
 ## Security and engineering
 

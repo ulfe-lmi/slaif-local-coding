@@ -325,18 +325,22 @@ the source-conflict law), the bridge-owned preflight ledgers and
 their fixed typed refusals, and their typed tests. It does NOT earn:
 lean/greedy admission (G03–G05), entry/cache identity and replay/
 overlap invalidation (C01/C02/C04–C06), RAM (C03/M0x), recovery,
-compilation or replacement. Those remain the mandatory 018-c+ stages
-at their NOT RUN/PENDING states in `docs/CACHE-REWORK-LEDGER.md`.
+compilation or replacement. Those were delivered by the later
+accepted 018-c+ stages and by 019–024 in their own objectives
+(states in `docs/CACHE-REWORK-LEDGER.md`).
 No automatic acceptance follows from this document or from green
 focused tests: objective 017 is ACCEPTED at its bounded
 pure-observation scope with process qualifications and merged to main
 at ffaabf4b (017-am decision); 018-a is ACCEPTED at the bounded
 inert graph-foundation scope with process qualifications
-(strategic decision `reviews/018-a-decision.md`; PR 26 remains
-unmerged until the rest of numeric 018 is complete); 018-b is
+(strategic decision `reviews/018-a-decision.md`); 018-b is
 ACCEPTED AT THE BOUNDED INERT BUNDLE-PROOF SCOPE WITH PROCESS
-QUALIFICATIONS (strategic decision `reviews/018-b-decision.md`); 018-c is
-an implemented inert admission/identity slice pending strategic
-acceptance (contract `docs/CACHE-BUNDLE-ADMISSION-CONTRACT.md`); the
-remaining 018 stages (C04/C05/version/edge-withdrawal chronology and the
-remaining G/C/S criteria) and 019–024 remain mandatory.
+QUALIFICATIONS (strategic decision `reviews/018-b-decision.md`);
+018-c is accepted at its bounded inert
+admission/structural-identity scope with process
+qualifications (contract `docs/CACHE-BUNDLE-ADMISSION-CONTRACT.md`);
+the
+remaining 018 stages (C04/C05/version/edge-withdrawal chronology
+and the remaining G/C/S criteria) were completed by the later
+accepted same-018 rounds, and 019–024 delivered in their own
+objectives.

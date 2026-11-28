@@ -13,7 +13,7 @@ family and is stated in each fixture's `observed_format_authority`:
   `function_call_output` (and Chat `tool_calls` / `tool`) pairing plus the
   **exec wrapper text form**; their observed-format authority is the human
   handoff section 6.2 documented real format
-  ([`docs/CACHE-REWORK.md`](../../../docs/CACHE-REWORK.md)), with synthetic
+  ([`docs/CACHE-REWORK.md`](../../../../docs/CACHE-REWORK.md)), with synthetic
   supplemental values (chunk IDs, timings, content). The real-format
   `Chunk ID:` header and the explicitly earned compatible `Chunk Id:`
   variant are both exercised.

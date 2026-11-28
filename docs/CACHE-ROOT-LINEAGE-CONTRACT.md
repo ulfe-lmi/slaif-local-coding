@@ -56,12 +56,7 @@ HISTORICAL-REPORT CORRECTIONS (strategic decision
 (separate contract
 `docs/CACHE-ROOT-REGION-GRAPH-CONTRACT.md`) is the graph half of
 the same-018 consumer round — it derives the actual current
-graph under the selected root and is IMPLEMENTED and PENDING
-strategic review at its bounded graph-only scope. Whole 018
-remains open (the separate same-018 admission/full-result
-consumer still must consume the legitimate new state into
-admission; whole-018 review required before merge) and 019-024
-remain.
+graph under the selected root and is IMPLEMENTED and ACCEPTED at its bounded graph-only scope WITH PROCESS QUALIFICATIONS (strategic decision `S/reviews/018-r-decision.md`). Whole 018 is complete and merged to main (the same-018 admission/full-result consumer, 018-t, is ACCEPTED); 019-024 delivered in their own objectives.
 
 ## 1. Namespace, scope keys and caller trust
 

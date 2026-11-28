@@ -255,8 +255,9 @@ bounded public composition over the accepted 017 observation surfaces
 representation), and their typed tests. It does NOT earn: lean/greedy
 admission (G03–G05), entry/cache identity and replay invalidation
 (C01/C02/C04–C06), RAM (C03/M0x), recovery, compilation or replacement.
-Those remain the mandatory 018-b/c+ stages at their NOT RUN/PENDING
-states in `docs/CACHE-REWORK-LEDGER.md`. No automatic acceptance follows
+Those were delivered by the later accepted 018-b/c+ stages and by
+019–024 in their own objectives (states in
+`docs/CACHE-REWORK-LEDGER.md`). No automatic acceptance follows
 from this document or from green focused tests: objective 017 is
 ACCEPTED at its bounded pure-observation scope with process
 qualifications and merged to main at ffaabf4b (017-am decision);
@@ -265,7 +266,10 @@ process qualifications (strategic decision `reviews/018-a-decision.md`);
 018-b is accepted at its bounded inert bundle-proof scope with
 process qualifications; 018-c is accepted at its bounded inert
 admission/structural-identity scope with process qualifications
-(strategic decision `S/reviews/018-c-decision.md`); 018-d is an
-implemented inert causal-occurrence-ledger slice pending strategic
-acceptance; broader 018 current-version/overlap/edge-withdrawal work
-and 019–024 remain mandatory.
+(strategic decision `S/reviews/018-c-decision.md`); 018-d is
+accepted at its bounded inert causal-occurrence-ledger scope with
+process qualifications (strategic decision
+`S/reviews/018-d-decision.md`); broader 018
+current-version/overlap/edge-withdrawal work was completed by the
+later accepted same-018 rounds, and 019–024 delivered in their
+own objectives.

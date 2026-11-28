@@ -18,8 +18,7 @@ ACCEPTED at its bounded inert causal-occurrence-ledger scope WITH
 process qualifications (strategic decision
 `S/reviews/018-d-decision.md`); like 018-a/018-b/018-c (all
 ACCEPTED at their bounded inert scopes with process
-qualifications) it is delivered as inert code on PR 26, which stays
-unmerged until the whole numeric 018 is complete. It is pure,
+qualifications) it is delivered as inert code on PR 26. It is pure,
 bounded and never active in the adapter
 runtime; no command string is executed and no model/native/client/
 service facility is started. It earns the C05 CAUSAL MECHANISM at its
@@ -28,15 +27,16 @@ distinguishable; causality only through frozen parent evidence) and
 NOT the current-version/overlap/stale-injection acceptance:
 current-version selection, overlap/replay invalidation of live
 entries, version-owned ordinary-edge and group-certificate withdrawal
-and current reachability/admission integration remain later mandatory
-same-018 work, then 019 (RAM session ownership, capacity/backpressure,
-single-flight, lifecycle), 020 (protected exact-original recovery
-checkpoints and lazy restart rebuilding), 021 (pinned tokenizer and
-typed bundle compiler), 022 (transactional source replacement and
-endpoint integration), 023 (full-stack adversarial/lifecycle/
-isolation/cancellation matrix) and 024 (bounded actual-model/
-genuine-Codex qualification); nothing here is a v1 runtime,
-compiler-hit, actual-receipt, wire or recovery claim.
+and current reachability/admission integration were completed by the
+later accepted same-018 rounds at their bounded inert scopes; 019
+(RAM session ownership, capacity/backpressure, single-flight,
+lifecycle), 020 (protected exact-original recovery checkpoints and
+lazy restart rebuilding), 021 (pinned tokenizer and typed bundle
+compiler), 022 (transactional source replacement and endpoint
+integration), 023 (full-stack adversarial/lifecycle/isolation/
+cancellation matrix) and 024 (bounded actual-model/genuine-Codex
+qualification) delivered in their own objectives; nothing here is a
+v1 runtime, compiler-hit, actual-receipt, wire or recovery claim.
 
 ## 1. Namespace, scope keys and caller trust
 

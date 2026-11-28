@@ -407,7 +407,7 @@ of signed identity, gateway quotas/accounting, generic production readiness, and
 cutover remain outside this repository's production boundary. Fixture-specific acceptance is recorded in the
 [historical ledger](OBJECTIVE-004-LEDGER.md).
 
-## The `dependency-bundles-v1` profile (022-a configuration, 022-b pure-transaction and 022-c application-transaction slices implemented; the v1 runtime active on opted-in routes at its bounded application scope)
+## The `dependency-bundles-v1` profile (the v1 runtime active on opted-in routes at its bounded application scope)
 
 The approved dependency-bundle cache rework ([the handoff](CACHE-REWORK.md),
 [the implementation plan](CACHE-IMPLEMENTATION-PLAN.md)) is selected by the
@@ -426,17 +426,7 @@ tool-free compiler channel, and the live session table) when the
 closed v1 configuration is complete and valid, and refuses at
 startup with a fixed typed error (before constructing an HTTP
 client) only on a missing or unprepared recovery root or an
-unresolvable marker key reference. A settings model or a refused
-app does not establish v1 readiness, source replacement,
-native-format, streaming or recovery qualification beyond the
-bounded 022-c fake-upstream application scope; the later 023-024
-stages remain unearned. The 024-a preparation slice adds a closed
-opt-in v1 qualification probe (`scripts/v1_actual_model_probe.py`):
-serial, loopback-only, bound to the exact development artifact and
-opted-in v1 settings, with FAKE PEERS ONLY (no live inference, no
-Codex/model-client startup); the first real invocation requires a
-separate exact order. Legacy remains usable through its existing
-entry points.
+unresolvable marker key reference. A settings model or a refused app does not establish v1 readiness, source replacement, native-format, streaming or recovery qualification beyond the recorded bounded qualification scopes; the actual-model and genuine-Codex qualification is recorded in [the 024-k handoff](../oap/reports/024-k-cache-qualification-evidence-and-artifact-handoff.md) (installed adapter, loopback Codex client, approved Qwen model, development deployment scope). The closed opt-in v1 qualification probe (`scripts/v1_actual_model_probe.py`) is serial, loopback-only, and bound to the exact development artifact and opted-in v1 settings. Legacy remains usable through its existing entry points.
 
 ### The `[context_cache]` keys
 
@@ -569,12 +559,10 @@ at `144af0bd5e34387afcb8e3f9ddf761eabd56e817`, per the 022 order;
 contract [the token-compiler contract](CACHE-TOKEN-COMPILER-CONTRACT.md)).
 The 022-a slice is the first same-objective 022 stage: this explicit
 configuration contract plus the fixed `create_app` v1 startup refusal,
-implemented at the INERT configuration layer (PENDING strategic review).
+implemented at the INERT configuration layer.
 The 022-b pure exact-span source replacement transaction (policy 12 /
 rework section 11; `bundle_replace.py` / `bundle_replace_models.py`;
-`tests/test_bundle_replace.py`) is implemented at the INERT pure-
-transaction layer (PENDING strategic review at its bounded pure-
-transaction scope). The 022-c application transaction (the runnable
+`tests/test_bundle_replace.py`) is implemented at the INERT pure-transaction layer. The 022-c application transaction (the runnable
 governed v1 request path on the actual `create_app` entry point: the
 closed historical read-root replay gap, the marker pre-check before the transition's raw acquisition
 (the cold bootstrap's gate wired by 022-d), the single outgoing transformed body at the byte-
@@ -588,9 +576,8 @@ undurable record set is refused on replay, never forwarded under the
 stale proof), the fixed typed v1 refusal family with no raw fallback,
 and the `marker_key_env` protected environment reference;
 `tests/test_app.py`, `tests/test_v1_application.py`) is implemented
-at the APPLICATION-TRANSACTION layer, active on opted-in v1 routes
-(PENDING strategic review at its bounded fake-upstream application
-scope). The 022-d application closure (the closed COLD marker/
+at the APPLICATION-TRANSACTION layer, active on opted-in v1 routes.
+The 022-d application closure (the closed COLD marker/
 source-carrier gate before any cold raw acquisition, owner allocation
 or checkpoint — the fixed typed 409 with zero new owner, generation,
 compile or main forward, ordinary non-source marker-shaped text
@@ -617,11 +604,7 @@ a new epoch); stream disconnect closing the upstream; the ungoverned
 route forwarded byte-identical; and the fixed typed v1 refusal family
 at the app boundary with no raw fallback; `tests/test_app.py`,
 `tests/test_v1_application.py`) is implemented at the same
-APPLICATION-TRANSACTION layer, active on opted-in v1 routes (PENDING
-strategic review at its bounded fake-upstream application scope on
-both endpoints). Objectives 023-024 remain the mandatory unearned
-runtime stages; the planned mechanism above beyond the 022-d scope
-stays unearned.
+APPLICATION-TRANSACTION layer, active on opted-in v1 routes.
 
 ## Running the adapter
 

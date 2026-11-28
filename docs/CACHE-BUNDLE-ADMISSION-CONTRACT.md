@@ -17,8 +17,7 @@ This slice itself is IMPLEMENTED and ACCEPTED at its bounded inert
 admission/structural-identity scope WITH process qualifications
 (strategic decision `S/reviews/018-c-decision.md`); like 018-a and
 018-b (both ACCEPTED at their bounded inert scopes with process
-qualifications) it is delivered as inert code on PR 26, which stays
-unmerged until the whole numeric 018 is complete. It is pure,
+qualifications) it is delivered as inert code on PR 26. It is pure,
 bounded and never active in the adapter runtime; no
 command string is executed and no model/native/client/service
 facility is started. It earns G03-G05, the structural (not runtime)
@@ -26,18 +25,20 @@ C01/C02/C06
 slices and the continuing G01/G02/S01 foundation scope on top of the
 accepted 018-a (graph foundation) and 018-b (bundle-proof bridge)
 slices. Compilation, RAM retention, overlap/replay invalidation,
-source replacement and recovery remain later mandatory stages: the
+source replacement and recovery were delivered by the later accepted
 same-018 chronology stages (C04/C05/version/edge-withdrawal and the
-remaining G/C/S criteria), then 019 (RAM session ownership, capacity/
-backpressure, single-flight, lifecycle), 020 (protected exact-original
-recovery checkpoints and lazy restart rebuilding), 021 (pinned
-tokenizer and typed bundle compiler: C/32 slots, aggregate/reserves,
-compile-once), 022 (transactional source replacement and endpoint
-integration), 023 (full-stack adversarial/lifecycle/isolation/
-cancellation matrix) and 024 (bounded actual-model/genuine-Codex
-qualification); nothing here is a v1 runtime, compiler-hit or recovery
-claim. C01 here proves STRUCTURAL entry interning only; later
-021/023 actual compile-once/hit qualification stays mandatory.
+remaining G/C/S criteria) at their bounded inert scopes, and by 019
+(RAM session ownership, capacity/backpressure, single-flight,
+lifecycle), 020 (protected exact-original recovery checkpoints and
+lazy restart rebuilding), 021 (pinned tokenizer and typed bundle
+compiler: C/32 slots, aggregate/reserves, compile-once), 022
+(transactional source replacement and endpoint integration), 023
+(full-stack adversarial/lifecycle/isolation/cancellation matrix) and
+024 (bounded actual-model/genuine-Codex qualification) in their own
+objectives; nothing here is a v1 runtime, compiler-hit or recovery
+claim. C01 here proves STRUCTURAL entry interning only; the later
+021/023 actual compile-once/hit qualification was delivered in those
+objectives.
 The region-compatible admission-models slice (018-s, `docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md`) reuses this contract's unchanged canonical namespace/key-record/`_canonical_entry_key` recipe and `BundleKeyRecord` as component data at its bounded model/local-boundary scope; nothing here changes.
 
 ## 1. Namespace caller trust (R1/R2, 018-a pattern)

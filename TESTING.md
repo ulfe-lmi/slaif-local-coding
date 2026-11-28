@@ -64,15 +64,15 @@ for clean rebuilds and RC freezing.
 | Documentation | Required landing/install pages, working relative links, current claims, pull-only operator path and protected secret-file preparation. |
 | Packaging | Explicit artifact contents, fresh non-editable installation, exact wheel/input-map binding and recorded toolchain. |
 
-## Planned dependency-bundle cache profile (v1)
+## Dependency-bundle cache profile (v1)
 
 The approved dependency-bundle cache rework
 ([docs/CACHE-REWORK.md](docs/CACHE-REWORK.md),
 [docs/CACHE-IMPLEMENTATION-PLAN.md](docs/CACHE-IMPLEMENTATION-PLAN.md)) is
-delivered in planned implementation stages tracked by [the stage
-ledger](docs/CACHE-REWORK-LEDGER.md). The legacy-profile suites above
-continue to cover the currently implemented behavior. The planned v1
-layers, per the ledger's owning stage, are:
+delivered in the recorded implementation stages tracked by [the
+stage ledger](docs/CACHE-REWORK-LEDGER.md). The legacy-profile suites above
+continue to cover the legacy behavior. The v1 layers, per the
+ledger's owning stage, are:
 
 - versioned real-format root/read/result/span fixtures, including combined
   multi-file reads, absolute workspace paths, literal loops, truncation
@@ -102,9 +102,9 @@ layers, per the ledger's owning stage, are:
 The 024-a preparation slice (`scripts/v1_actual_model_probe.py`,
 `tests/test_v1_probe.py`, the `tests/test_live.py` opt-in live gate)
 is prepared at its bounded software-only scope (closed loopback
-candidate on 18031, exact development artifact, fake peers only);
-the actual-model, genuine-client and genuine-compaction criteria
-remain `NOT RUN` and unearned.
+candidate on 18031, exact development artifact); the
+actual-model, genuine-client and genuine-compaction criteria are
+qualified at their recorded bounded scopes ([the 024-k handoff](oap/reports/024-k-cache-qualification-evidence-and-artifact-handoff.md)).
 
 Stage 017 (tracked in the stage ledger) has landed the D01-D08 observation
 slices of the first item as the inert pure observation package
@@ -295,9 +295,9 @@ binding; the EXACT input state retained on every outcome and
 no usable source/graph on any non-ready outcome) is
 ACCEPTED at its bounded inert selected-root source/current-graph scope WITH PROCESS QUALIFICATIONS AND EXPLICIT HISTORICAL-REPORT CORRECTIONS (strategic decision `S/reviews/018-r-decision.md`; contract
 [docs/CACHE-ROOT-REGION-GRAPH-CONTRACT.md](docs/CACHE-ROOT-REGION-GRAPH-CONTRACT.md);
-`tests/test_root_region_graph.py`); the 018-s region-compatible admission-models slice (the NEW `cache-root-region-admission-models/v1`/`root-region-admission-models-policy/v1` contract: the region-compatible ROOT_ENTRY/FILE entry and admission-parent data models, the unchanged canonical 018-c keys, the complete reverse member index and the versioned local before-work validation-reservation helpers; MODEL/LOCAL-BOUNDARY ONLY — no public derivation, no whole-operation bound set, no runtime) is ACCEPTED at its bounded inert model/local-boundary scope WITH PROCESS QUALIFICATIONS AND EXPLICIT HISTORICAL-REPORT CORRECTIONS (strategic decision `S/reviews/018-s-decision.md`; contract [docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md](docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md); `tests/test_root_region_admission_models.py`); the 018-t complete root-region admission consumer (the separate `cache-root-region-admission/v1`/`root-region-admission-policy/v1` public operation `derive_root_region_admission`: the ACTUAL P state/namespace in, the ACTUAL R including the ACTUAL same-run Q/P/F/E derived EXACTLY ONCE, the ACTUAL selected-root-aware G assembly, and the complete full-result THIRD carrying boundary under ONE entire-consumer outer (total work 8388608, own diagnostics 64, default AND hard) with every inherited domain independently binding, the T-only actual-owner witness billing as a NEW versioned reservation strategy with the S default recipe unchanged, and the complete permanent A-G evidence matrix) is ACCEPTED at its bounded complete-consumer scope WITH PROCESS QUALIFICATIONS AND EXPLICIT IMMUTABLE-REPORT CORRECTIONS (strategic decision `S/reviews/018-t-decision.md`); 019 is active: 019-a (bounded RAM owner and atomic state storage; contract [docs/CACHE-RAM-STATE-CONTRACT.md](docs/CACHE-RAM-STATE-CONTRACT.md); `tests/test_bundle_ram_state.py`) is ACCEPTED at its bounded inert RAM owner/store scope WITH PROCESS QUALIFICATIONS AND IMMUTABLE-REPORT CORRECTIONS (strategic decision `S/reviews/019-a-decision.md`), and 019-b (bounded async single-flight work plane; contract [docs/CACHE-RAM-WORK-CONTRACT.md](docs/CACHE-RAM-WORK-CONTRACT.md); `tests/test_bundle_ram_work.py`) delivered bounded INERT async single-flight / attempt orchestration NOT ACCEPTED against the complete accounting requirement or whole 019 (strategic decision `S/reviews/019-b-decision.md`); 019-c (whole-019 closure; `tests/test_bundle_ram_lifecycle.py`) implements the remaining pressure/source-scale/lifecycle closure at the INERT injected-work layer (aggregate pressure with high-water shared-container retention, the bounded pre-accounted `owner_quarantined` adverse-currentness fence, substantial-source/accumulated-history over ACTUAL accepted records, cancellation/update/teardown races and the denied-filesystem lifecycle proof), and 020-a (whole-020 protected session recovery component; contract [docs/CACHE-RECOVERY-CONTRACT.md](docs/CACHE-RECOVERY-CONTRACT.md); `tests/test_bundle_recovery_codec.py`, `tests/test_bundle_recovery_store.py`, `tests/test_bundle_recovery_resume.py`) implements the WHOLE 020 component stage at the INERT recovery-component layer (closed record/codec, protected per-session store with the actual committed-outcome fault law and an actual process crash during publication, bounded shared-RAM recovery reservations against the SAME 019 ceilings, the durable epoch binding, the fail-closed quarantine fence, the owned bounded async store IO with drain-before-release races, and the address-only multi-dormant-session restart with lazy once-per-epoch rebuild), PENDING strategic review; 020-024 remain mandatory unearned stages).
+`tests/test_root_region_graph.py`); the 018-s region-compatible admission-models slice (the NEW `cache-root-region-admission-models/v1`/`root-region-admission-models-policy/v1` contract: the region-compatible ROOT_ENTRY/FILE entry and admission-parent data models, the unchanged canonical 018-c keys, the complete reverse member index and the versioned local before-work validation-reservation helpers; MODEL/LOCAL-BOUNDARY ONLY — no public derivation, no whole-operation bound set, no runtime) is ACCEPTED at its bounded inert model/local-boundary scope WITH PROCESS QUALIFICATIONS AND EXPLICIT HISTORICAL-REPORT CORRECTIONS (strategic decision `S/reviews/018-s-decision.md`; contract [docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md](docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md); `tests/test_root_region_admission_models.py`); the 018-t complete root-region admission consumer (the separate `cache-root-region-admission/v1`/`root-region-admission-policy/v1` public operation `derive_root_region_admission`: the ACTUAL P state/namespace in, the ACTUAL R including the ACTUAL same-run Q/P/F/E derived EXACTLY ONCE, the ACTUAL selected-root-aware G assembly, and the complete full-result THIRD carrying boundary under ONE entire-consumer outer (total work 8388608, own diagnostics 64, default AND hard) with every inherited domain independently binding, the T-only actual-owner witness billing as a NEW versioned reservation strategy with the S default recipe unchanged, and the complete permanent A-G evidence matrix) is ACCEPTED at its bounded complete-consumer scope WITH PROCESS QUALIFICATIONS AND EXPLICIT IMMUTABLE-REPORT CORRECTIONS (strategic decision `S/reviews/018-t-decision.md`); 019-a (bounded RAM owner and atomic state storage; contract [docs/CACHE-RAM-STATE-CONTRACT.md](docs/CACHE-RAM-STATE-CONTRACT.md); `tests/test_bundle_ram_state.py`) is ACCEPTED at its bounded inert RAM owner/store scope WITH PROCESS QUALIFICATIONS AND IMMUTABLE-REPORT CORRECTIONS (strategic decision `S/reviews/019-a-decision.md`), and 019-b (bounded async single-flight work plane; contract [docs/CACHE-RAM-WORK-CONTRACT.md](docs/CACHE-RAM-WORK-CONTRACT.md); `tests/test_bundle_ram_work.py`) delivered bounded INERT async single-flight / attempt orchestration NOT ACCEPTED against the complete accounting requirement or whole 019 (strategic decision `S/reviews/019-b-decision.md`); 019-c (whole-019 closure; `tests/test_bundle_ram_lifecycle.py`) implements the remaining pressure/source-scale/lifecycle closure at the INERT injected-work layer (aggregate pressure with high-water shared-container retention, the bounded pre-accounted `owner_quarantined` adverse-currentness fence, substantial-source/accumulated-history over ACTUAL accepted records, cancellation/update/teardown races and the denied-filesystem lifecycle proof), and 020-a (whole-020 protected session recovery component; contract [docs/CACHE-RECOVERY-CONTRACT.md](docs/CACHE-RECOVERY-CONTRACT.md); `tests/test_bundle_recovery_codec.py`, `tests/test_bundle_recovery_store.py`, `tests/test_bundle_recovery_resume.py`) implements the WHOLE 020 component stage at the INERT recovery-component layer (closed record/codec, protected per-session store with the actual committed-outcome fault law and an actual process crash during publication, bounded shared-RAM recovery reservations against the SAME 019 ceilings, the durable epoch binding, the fail-closed quarantine fence, the owned bounded async store IO with drain-before-release races, and the address-only multi-dormant-session restart with lazy once-per-epoch rebuild).
 
-All v1 runtime criteria remain `NOT RUN` until their owning stage lands. The versioned
+Criterion-level v1 runtime state is tracked in [the stage ledger](docs/CACHE-REWORK-LEDGER.md) at each criterion's actual earned scope. The versioned
 contract is documented in
 [docs/CACHE-OBSERVATION-CONTRACT.md](docs/CACHE-OBSERVATION-CONTRACT.md).
 
@@ -306,16 +306,9 @@ that stage; it never substitutes for actual-model, genuine-Codex,
 native-compaction or artifact qualification. A criterion passes only after its own
 required evidence layers pass and are reviewed: pure/unit/fake criteria may
 be proven by their named layers, whereas actual-model, genuine-Codex,
-native-compaction and artifact claims require their distinct evidence. All v1 runtime criteria are `NOT RUN`
-(planned) until their owning stage lands, is implemented, is tested at every
-required layer, and is reviewed; no legacy or fixture result substitutes for
-them, and a recognized root with absent dependencies fails overall rework
-acceptance (O01).
+native-compaction and artifact claims require their distinct evidence. A v1 runtime criterion passes only when its own required evidence layers pass and are reviewed; no legacy or fixture result substitutes for it, and a recognized root with absent dependencies fails overall rework acceptance (O01).
 RC10 is the historical baseline for the rework, not a rework-qualified
-artifact. The planned v1 configuration surface is documented as planned
-and non-runnable in [the configuration
-reference](docs/ADAPTER-CONFIGURATION.md); its examples are not runnable
-until the configuration implementation lands.
+artifact. The v1 configuration surface is documented in [the configuration reference](docs/ADAPTER-CONFIGURATION.md).
 
 ## Gateway contract tests
 

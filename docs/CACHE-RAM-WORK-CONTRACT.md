@@ -20,13 +20,13 @@ is 021). It is implemented as inert typed modules
 INERT async single-flight / attempt orchestration NOT ACCEPTED
 against the complete accounting requirement or whole 019
 (strategic decision `S/reviews/019-b-decision.md`); the
-whole-019 closure round 019-c supplies the remaining
+whole-019 closure round 019-c supplied the remaining
 aggregate-pressure, substantial-source / accumulated-history
 and lifecycle evidence on the SAME PR, and this contract's
 occupancy / reservation law reflects the delivered coordinator.
-020-024 remain mandatory; this slice is never active in the
-adapter request execution path and qualifies no v1 runtime
-criterion.
+020-024 delivered in their own objectives; at that stage this
+slice was not active in the adapter request execution path and
+qualified no v1 runtime criterion.
 
 ## 1. Enabling and public surface
 
