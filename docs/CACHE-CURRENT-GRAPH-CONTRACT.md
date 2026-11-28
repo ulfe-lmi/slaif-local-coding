@@ -17,18 +17,18 @@ edges and group certificates, the honest per-node availability
 states, the least complete AND/OR depths, and the retained
 unreachable possession. It does NOT select admission entries,
 compile, inject, replace, own RAM services, refresh the root, or
-execute observed commands. It is delivered as inert code on PR 26
-(which stays unmerged until the whole numeric 018 is complete),
-IMPLEMENTED and PENDING strategic acceptance at its bounded inert
-scope: like the accepted 017, 018-a, 018-b, 018-c, 018-d and 018-e
+execute observed commands. It is delivered as inert code on PR 26,
+IMPLEMENTED and ACCEPTED at its bounded inert scope WITH PROCESS QUALIFICATIONS (S/reviews/018-f-decision.md): like the accepted 017, 018-a, 018-b, 018-c, 018-d and 018-e
 slices it is pure and never active in the adapter runtime. It earns
 the C04/C05 current graph MECHANISM at its bounded scope only
 (PARTIAL); current admission/entry planning with canonical 018-c
-keys, the explicit root-refresh authority-lineage contract,
-stale-injection end-to-end acceptance and the remaining whole-018
-acceptance remain later mandatory same-018 work, then 019–024;
-nothing here is a v1 runtime, compiler-hit, actual-wire-receipt,
-recovery, client or root-refresh claim.
+keys, the explicit root-refresh authority-lineage contract and the
+remaining whole-018 acceptance were completed by the later accepted
+same-018 rounds at their bounded inert scopes; the stale-injection
+end-to-end runtime evidence and the 019–024 delivery are tracked in
+[the stage ledger](CACHE-REWORK-LEDGER.md); nothing here is a v1
+runtime, compiler-hit, actual-wire-receipt, recovery, client or
+root-refresh claim.
 
 This F kernel is also the ACTUAL graph phase of the 018-r
 selected-root-region consumer

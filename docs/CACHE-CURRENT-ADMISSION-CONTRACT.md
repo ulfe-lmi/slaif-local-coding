@@ -15,17 +15,15 @@ the current admission entries with the canonical 018-c semantic
 keys, the exact retained source/provenance and the complete reverse
 member index. It does NOT select compiler targets, compile, inject,
 replace, own RAM services, refresh the root, or execute observed
-commands. It is delivered as inert code on PR 26 (which stays
-unmerged until the whole numeric 018 is complete), IMPLEMENTED and
-PENDING strategic acceptance at its bounded inert scope: like the
+commands. It is delivered as inert code on PR 26,
+IMPLEMENTED and ACCEPTED at its bounded inert scope WITH PROCESS QUALIFICATIONS (S/reviews/018-g-decision.md): like the
 accepted 017, 018-a, 018-b, 018-c, 018-d, 018-e and the accepted
 018-f slices it is pure and never active in the adapter runtime. 018-f
 is accepted ONLY at its actual bounded inert current-graph scope WITH
-process qualifications (S/reviews/018-f-decision.md); 018-g is PENDING
-acceptance at this bounded inert scope. The region-compatible admission-models slice (018-s, `docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md`) carries the actual `CurrentAdmissionBounds` and reuses the actual generic FILE entry assembly, reverse-index row model and admission-reason law at its bounded model/local-boundary scope; nothing here changes. It earns the whole-018
+process qualifications (S/reviews/018-f-decision.md); 018-g is ACCEPTED at this bounded inert scope (S/reviews/018-g-decision.md). The region-compatible admission-models slice (018-s, `docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md`) carries the actual `CurrentAdmissionBounds` and reuses the actual generic FILE entry assembly, reverse-index row model and admission-reason law at its bounded model/local-boundary scope; nothing here changes. It earns the whole-018
 current-version admission MECHANISM at its bounded scope only
 (PARTIAL); no runtime stale-injection, compiler activation,
-root-refresh or later-stage pass is claimed; 019–024 remain.
+root-refresh or later-stage pass is claimed.
 
 ## 1. Input, namespace revalidation and caller trust
 

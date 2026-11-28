@@ -73,15 +73,14 @@ contract `docs/CACHE-ROOT-REGION-LINEAGE-CONTRACT.md`; the
 over the 018-p state — contract
 `docs/CACHE-ROOT-REGION-CURRENTNESS-CONTRACT.md` — that this
 composition does not consume; the same-018 consumer round that
-must consume the legitimate new region state into the actual
-graph/admission is still mandatory — the 018-r graph half is
+consumes the legitimate new region state into the actual
+graph/admission is complete (018-t, ACCEPTED) — the 018-r graph half is
 ACCEPTED at its bounded inert selected-root source/current-graph scope WITH PROCESS QUALIFICATIONS AND EXPLICIT HISTORICAL-REPORT CORRECTIONS (strategic decision `S/reviews/018-r-decision.md`),
 contract `docs/CACHE-ROOT-REGION-GRAPH-CONTRACT.md`). The 018-s
 region-compatible admission-models slice (contract
 `docs/CACHE-ROOT-REGION-ADMISSION-MODELS-CONTRACT.md`) is the
 model/local-boundary companion that carries the region-version state
-this composition honestly refuses (PENDING review at its bounded
-scope; nothing here changes). At
+this composition honestly refuses (the 018-s slice is ACCEPTED at its bounded model/local-boundary scope, strategic decision `S/reviews/018-s-decision.md`; nothing here changes). At
 its bounded inert scope, like the accepted 017,
 018-a..h slices, it is pure, bounded and never active in the
 adapter runtime; no
@@ -92,7 +91,7 @@ current-version/overlap stage of whole 018 that recomputes the root
 closure, withdraws/restores entries and canonical root/authority
 keys under one outer budget); it does NOT implement compilation,
 RAM ownership, replacement, recovery, wire or actual-model
-qualification, and 019-024 remain mandatory.
+qualification; 019-024 delivered in their own objectives.
 
 ## 1. Inputs, namespace, scope keys and caller trust
 

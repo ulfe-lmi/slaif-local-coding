@@ -16,8 +16,7 @@ and ownership groups are CURRENT_KNOWN, CURRENT_OPAQUE, STALE,
 CONTENT_CONFLICT or OWNERSHIP_AMBIGUITY, and indexes the overlapping
 represented paths. It does NOT select current graph reachability or
 admission, compile, inject, replace, or own RAM services. It is
-delivered as inert code on PR 26 (which stays unmerged until the
-whole numeric 018 is complete), ACCEPTED at its bounded inert
+delivered as inert code on PR 26, ACCEPTED at its bounded inert
 scope WITH process qualifications (strategic decision
 `S/reviews/018-e-decision.md` and addendum): like the accepted
 017, 018-a, 018-b, 018-c and 018-d slices it is pure and never
@@ -25,17 +24,19 @@ active in the adapter runtime; no command string is executed and no
 model/native/client/service facility is started. It earns the
 C04/C05 currentness/overlap MECHANISM at its bounded scope only;
 current graph reachability/admission integration, version-owned
-ordinary-edge and group-certificate withdrawal, stale-injection
-end-to-end acceptance and the explicit root-refresh
-authority-lineage contract remain later mandatory same-018 work,
-then 019 (RAM session ownership, capacity/backpressure,
-single-flight, lifecycle), 020 (protected exact-original recovery
-checkpoints and lazy restart rebuilding), 021 (pinned tokenizer and
-typed bundle compiler), 022 (transactional source replacement and
-endpoint integration), 023 (full-stack adversarial/lifecycle/
-isolation/cancellation matrix) and 024 (bounded actual-model/
-genuine-Codex qualification); nothing here is a v1 runtime,
-compiler-hit, actual-receipt, wire or recovery claim.
+ordinary-edge and group-certificate withdrawal and the explicit
+root-refresh authority-lineage contract were completed by the
+later accepted same-018 rounds at their bounded inert scopes; the
+stale-injection end-to-end runtime evidence, and the 019–024
+delivery, are tracked in [the stage ledger](CACHE-REWORK-LEDGER.md)
+(019: RAM session ownership, capacity/backpressure, single-flight,
+lifecycle; 020: protected exact-original recovery checkpoints and
+lazy restart rebuilding; 021: pinned tokenizer and typed bundle
+compiler; 022: transactional source replacement and endpoint
+integration; 023: full-stack adversarial/lifecycle/isolation/
+cancellation matrix; 024: bounded actual-model/genuine-Codex
+qualification); nothing here is a v1 runtime, compiler-hit,
+actual-receipt, wire or recovery claim.
 
 ## 1. Input, namespace revalidation and caller trust
 

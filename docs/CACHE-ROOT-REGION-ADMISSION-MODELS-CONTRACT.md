@@ -38,9 +38,11 @@ decision `S/reviews/018-r-decision.md`). It closes nothing end to end:
 the separate same-018 complete admission/full-result consumer (which
 must derive ACTUAL R from ACTUAL P in its own entire charged operation
 and independently earn its own source-scale and whole-operation
-evidence), the original whole-018 G/C/S and repair-criteria audit, and
-stages 019-024 remain mandatory, and model-only output never waives
-them. Like the accepted bounded 018 slices it is pure, bounded and
+evidence) was completed as the accepted 018-t round; the original
+whole-018 G/C/S and repair-criteria audit was completed with the
+acceptance of whole 018; stages 019-024 delivered in their own
+objectives; model-only output never waived those requirements. Like
+the accepted bounded 018 slices it is pure, bounded and
 never active in the adapter runtime: no command string is executed, no
 model/native/client/service facility is started, and no
 implementation/release/whole-018 status is upgraded by inherited green

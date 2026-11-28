@@ -206,8 +206,10 @@ slice's closed fence vocabulary with the bounded
 `owner_quarantined` adverse-currentness quarantine (section 3),
 an owned owner-shell scalar charged within the occupancy recipe
 and exited only by explicit teardown; all 018 law and the
-accepted 019-a behavior otherwise stay unchanged. Later same-019 work (single-flight, cancellation,
-pressure closure) and 020-024 remain mandatory. The separate
+accepted 019-a behavior otherwise stay unchanged. Later same-019
+work (single-flight, cancellation, pressure closure) was delivered
+within 019; 020-024 delivered in their own objectives. The
+separate
 019-b bounded async single-flight work plane (contract
 `docs/CACHE-RAM-WORK-CONTRACT.md`) is the later same-019 slice
 built OVER this store: it is opt-in via the registry

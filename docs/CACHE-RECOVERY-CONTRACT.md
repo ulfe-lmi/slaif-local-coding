@@ -15,11 +15,13 @@ accepted 019 RAM owner/work plane (`docs/CACHE-RAM-STATE-CONTRACT.md`,
 020 component stage at the INERT recovery-component layer (
 `tests/test_bundle_recovery_codec.py`,
 `tests/test_bundle_recovery_store.py`,
-`tests/test_bundle_recovery_resume.py`) and is PENDING strategic review at
-that bounded inert scope. The stage closes nothing end to end: no
-wire/HTTP integration (022), no actual compiler/tokenizer (021), no v1
-runtime activation; the component is never active in the adapter request
-execution path and qualifies no v1 runtime criterion.
+`tests/test_bundle_recovery_resume.py`) and is accepted at that
+bounded inert scope. At that stage the component closed nothing end to
+end: it had no wire/HTTP integration (022), no actual
+compiler/tokenizer (021), and no v1 runtime activation; the component
+was not active in the adapter request execution path at that stage
+and qualified no v1 runtime criterion. The later app-boundary wiring
+is recorded in [the stage ledger](CACHE-REWORK-LEDGER.md).
 
 ## 1. Versioned closed recovery record
 

@@ -40,8 +40,9 @@ HISTORICAL-REPORT CORRECTIONS (strategic decision
 acceptance to this slice or to whole 018. The separate same-018
 complete admission consumer (the 018-t round, `docs/CACHE-ROOT-
 REGION-ADMISSION-CONTRACT.md`) is the other half of that consumer
-round, and whole 018 (plus 019-024) remains open and mandatory. Like the
-accepted 017 slice and the accepted bounded 018 slices it is pure,
+round; whole 018 was subsequently completed and merged to main,
+and 019-024 delivered in their own objectives. Like the accepted
+017 slice and the accepted bounded 018 slices it is pure,
 bounded and never active in the adapter runtime: no command string
 is executed, no model/native/client/service facility is started,
 and no implementation/release/whole-018 status is upgraded by

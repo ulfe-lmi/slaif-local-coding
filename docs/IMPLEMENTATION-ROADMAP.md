@@ -2,7 +2,7 @@
 
 > Historical planning snapshot. Its PR states and release plans describe their
 > recorded dates and are superseded by GitHub and the exact RC artifact record.
-> For current product behavior and installation, use [README.md](README.md).
+> For current product behavior and installation, use [the project overview](../README.md).
 
 
 This roadmap is strategic context, not an activated order. Live GitHub/host

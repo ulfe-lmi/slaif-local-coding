@@ -472,10 +472,12 @@ exposes no usable resolved source.
 - It is ACCEPTED at its bounded inert selected-root
   source/current-graph scope WITH PROCESS QUALIFICATIONS AND
   EXPLICIT HISTORICAL-REPORT CORRECTIONS (strategic decision
-  `S/reviews/018-r-decision.md`); that acceptance does not
+    `S/reviews/018-r-decision.md`); that acceptance did not
   accept whole 018, the 018-t complete admission/full-result
   consumer (`docs/CACHE-ROOT-REGION-ADMISSION-CONTRACT.md`), or
-  019-024, all of which remain mandatory. R graph/source-scale results
+  019-024; whole 018 was subsequently completed and merged to main
+  (including the 018-t consumer), and 019-024 delivered in their own
+  objectives. R graph/source-scale results
   (including the measured multi-dependency history fixtures)
   are source-pinned baselines, not final acceptance of the
   consumer's own substantial-source and whole-operation

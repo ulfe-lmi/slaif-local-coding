@@ -434,8 +434,9 @@ readiness or authenticated runtime-isolation proof.
   and evidence in the existing ledger; nothing here upgrades
   any historical NOT ACCEPTED/PARTIAL decision.
 - Stages 019-024 (compiler, authenticated runtime, wire, RAM,
-  recovery and their acceptance) remain mandatory and are
-  NOT closed by this slice.
+  recovery and their acceptance) were not closed by this slice;
+  they delivered in their own objectives (see
+  `docs/CACHE-REWORK-LEDGER.md`).
 
 ## 11. Tests
 
