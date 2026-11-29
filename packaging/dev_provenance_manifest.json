@@ -3,14 +3,14 @@
     "sdist": {
       "entry_count": 317,
       "name": "slaif_local_coding-0.1.0.tar.gz",
-      "sha256": "aa90d5ed26d330ec5ba1e175e83b548ca3d0849891480b2aeba34f9cbbb984f3",
-      "size_bytes": 6298953
+      "sha256": "67a2c83e1b19be468ebfdbd36dadc6fbfbcc803af5bea47775658c6b62a02b1c",
+      "size_bytes": 6300063
     },
     "wheel": {
       "entry_count": 90,
       "name": "slaif_local_coding-0.1.0-py3-none-any.whl",
-      "sha256": "47a41ebd9b261fb1d0326e2ce19ffc1431717d4cf196b17c77de7926c18dda59",
-      "size_bytes": 4491147
+      "sha256": "3143a605d5025d7a350bcaba8770a451d1116d1c9748bfdc06b948d0a6df70af",
+      "size_bytes": 4491511
     }
   },
   "frozen_publication": {
@@ -22,7 +22,7 @@
     "wheel_sha256": "eb241dda2e079b29190868108c488edaf98261c84119bfd405070dea98b546b9"
   },
   "objective": "016-b",
-  "qualification_label": "development-source-3f68007974b4f0882ad44efa71c225df956c5ac3; not a release candidate; not released",
+  "qualification_label": "development-source-74d5852d199d591a8242d0b7d1458d7036bf9646; not a release candidate; not released",
   "release": false,
   "repository": "ulfe-lmi/slaif-local-coding",
   "schema": "slaif-dev-provenance-v1",
@@ -31,7 +31,7 @@
     "packaging/dev_provenance_manifest.json",
     "packaging/dev_provenance_manifest.schema.json"
   ],
-  "source_commit": "3f68007974b4f0882ad44efa71c225df956c5ac3",
+  "source_commit": "74d5852d199d591a8242d0b7d1458d7036bf9646",
   "source_inputs": {
     ".dockerignore": "b82e057eebcae9bc37bdc6700a2f0fa5bd4542e5df7ef9009aebfa481dbed482",
     ".github/workflows/ci.yml": "f65f8de611245590f88ec40102a240ff5cb9e0825aa52fe7221b11d484dc2480",
@@ -41,7 +41,7 @@
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "NOTICE": "95034243e7bde9fa107444a2c49d29966d989410498cff304cd867caf2879c3b",
     "QUICKSTART.md": "db325ea74268a57fbcff990e07537c6bc0999c0fedc99c9629199276d63d56e7",
-    "README.md": "7b8086642bc3ad8f2125e5d8dd13fac87a61dba297a851ca140f16431f3caabd",
+    "README.md": "8d6aa48bda2c7d03356b5c5d0f5a9ccd6faddec4dcd5f59a3b2e69577aab37ab",
     "THIRD_PARTY_NOTICES.md": "9eeb6fc116fc6ab57e1d55b1b12237dffba648dff529b617d0023cffc0a335cd",
     "compose.build.yaml": "954138d4831bd8abbba7100ca3364fb3180d7f39b6d309bed23e727b51359adb",
     "compose.yaml": "0928c9a66e808bb7d13118dffc22e61ce338157260b43b195ba0e7295f6332f3",
