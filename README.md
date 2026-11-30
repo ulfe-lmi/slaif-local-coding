@@ -17,10 +17,25 @@
 
 </div>
 
-SLAIF Local Coding is a self-hosted model-compatibility and context-
-virtualization layer for constrained local hardware. It lets ordinary Codex
-and OpenAI-compatible clients work reliably with local models that do not
-support the full OpenAI feature surface — without modifying the clients.
+**SLAIF Local Coding** helps a coding assistant make the most of a local
+model’s limited context in two ways.
+
+**Keep the latest screenshot.** On a route that supports one image at a
+time, SLAIF Local Coding sends the newest image and leaves older screenshots
+out of the request.
+
+**Keep the project’s rules in view.** A project’s constitution often starts
+with `AGENTS.md` and continues in files it links to. For example, `AGENTS.md`
+might direct the assistant to `TESTING.md`, where the project lists the
+checks required before submitting a change.
+
+With the dependency-bundle cache enabled, SLAIF Local Coding tracks those
+relationships as the assistant reads the files, compresses their instructions,
+and reuses the compact versions in later requests. When Codex shortens a long
+conversation, SLAIF Local Coding can put the relevant instructions back in
+front of the model. That way, a model with a small context window can still
+see which checks to run, even after the original file reads have dropped out
+of the conversation.
 
 ## Get started
 
